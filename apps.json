@@ -14,6 +14,26 @@
       ]
     },
     {
+      "name": "Steam",
+      "image-path": "/home/chris/sunshine/steamdeck.png",
+      "prep-cmd": [
+        {
+          "do": "/home/chris/sunshine/anbernic_connect.sh",
+          "undo": "/home/chris/sunshine/anbernic_disconnect.sh"
+        }
+      ]
+    },
+    {
+      "name": "Retro",
+      "image-path": "/home/chris/sunshine/retro.png",
+      "prep-cmd": [
+        {
+          "do": "/home/chris/sunshine/retro_connect.sh",
+          "undo": "/home/chris/sunshine/retro_disconnect.sh"
+        }
+      ]
+    },
+    {
       "name": "Desktop",
       "image-path": "desktop.png"
     },
